@@ -11,7 +11,10 @@ node_modules
 dist
 dist-ssr
 *.local
-
+.firebase/
+.firebaserc
+assets/favicon.png
+firebase.json
 # Environment variables
 .env
 
